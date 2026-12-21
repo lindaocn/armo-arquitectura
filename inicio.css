@@ -13,11 +13,13 @@
 }
 
 .home-project-text {
+    flex: none;
     margin-top: calc(69 * var(--u));
 }
 
 .home-project-text p {
     font-size: var(--fs-lead);
+    white-space: nowrap;
 }
 
 .home-project a {
@@ -25,6 +27,7 @@
 }
 
 .logo-simple {
+    flex: none;
     width: calc(530 * var(--u));
     height: auto;
 }

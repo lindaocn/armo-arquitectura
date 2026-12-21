@@ -209,6 +209,9 @@ h3{
             flex: 1;
             width: auto;
         }
+        p {
+            font-size: clamp(18px, 2.3vw, 24px);
+        }
     }
 
     h3 {

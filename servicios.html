@@ -1,17 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-<link href="header.css" rel="stylesheet">
-<link href="main.css" rel="stylesheet">
-<link href="footer.css" rel="stylesheet">
-<!-- Fonts -->
-<link rel="stylesheet" href="https://use.typekit.net/buh8yrg.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
+    <title>Servicios | ARMO Arquitectura</title>
+    <meta name="description" content="Servicios y proyectos de ARMO: visualización 3D, diseño, topografía y construcción.">
 
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://use.typekit.net/buh8yrg.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&family=Rubik+Mono+One&display=swap">
+
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="servicios.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="proyectos.js" defer></script>
 </head>
-<h1 class="in-construction">Still work in progress... Coming soon!</h1>
+<body>
+    <header class="header container">
+        <a href="index.html">
+            <img class="logo-header" src="images/logo-header.png" width="143" height="143" alt="ARMO Arquitectura, inicio">
+        </a>
+        <nav aria-label="Principal">
+            <ul class="header-list">
+                <li><a class="header-list-item" href="index.html">Inicio</a></li>
+                <li><a class="header-list-item" href="equipo.html">Equipo</a></li>
+                <li><a class="header-list-item" href="servicios.html" aria-current="page">Servicios</a></li>
+            </ul>
+        </nav>
+        <a class="button contact-button" href="index.html#contacto">Contáctanos</a>
+    </header>
+
+    <main>
+        <img class="services-mark" src="images/logo-simple.svg" width="530" height="276" alt="">
+
+        <h1 class="page-title"><span>Descubre nuestros</span> <strong>Servicios</strong></h1>
+
+        <div class="services">
+            <img class="services-shape services-shape-left" src="images/shape-left.svg" alt="">
+            <img class="services-shape services-shape-right" src="images/shape-right.svg" alt="">
+
+            <ul class="service-cards">
+                <li class="service-card">
+                    <div class="service-card-icon" style="--icon: 71%"><img src="images/badge-3d.svg" alt=""></div>
+                    <div>
+                        <h2>Visualización 3D</h2>
+                        <p>Renderizado, imágenes e impresión, 3D, recorridos en realidad virtual</p>
+                    </div>
+                </li>
+                <li class="service-card">
+                    <div class="service-card-icon" style="--icon: 73.5%"><img src="images/design-ideas.svg" alt=""></div>
+                    <div>
+                        <h2>Diseño</h2>
+                        <p>planos arquitectónicos y estructurales</p>
+                    </div>
+                </li>
+                <li class="service-card">
+                    <div class="service-card-icon" style="--icon: 86%"><img src="images/map.svg" alt=""></div>
+                    <div>
+                        <h2 class="title-turquoise">topografía</h2>
+                        <p>planimetrías, mapeo con dron/rtk</p>
+                    </div>
+                </li>
+                <li class="service-card">
+                    <div class="service-card-icon" style="--icon: 66.5%"><img src="images/model.svg" alt=""></div>
+                    <div>
+                        <h2>Construcción</h2>
+                        <p>Servicios de remodelación para zonas residenciales, comerciales y laborales</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <a class="button services-button" href="index.html#contacto" lang="en">Contact us for more information</a>
+
+        <section class="projects" id="proyectos" aria-labelledby="proyectos-title">
+            <h2 id="proyectos-title">Nuestros proyectos</h2>
+            <p class="projects-intro" lang="de">Unsere Projekte orientieren sich</p>
+
+            <div class="project-list container">
+                <article class="project">
+                    <div class="project-image">
+                        <div class="placeholder" role="img" aria-label="Foto del proyecto 1"></div>
+                        <img src="images/logo-simple.svg" alt="">
+                    </div>
+                    <h3 lang="en">first projet</h3>
+                    <button class="button" type="button" lang="en" data-project-toggle aria-expanded="false" aria-controls="project-1-details">Read more<span class="visually-hidden">: first projet</span></button>
+                </article>
+                <div class="project-details project-details-first" id="project-1-details" hidden>
+                    <p>For : lorem ipsum dolor</p>
+                    <p>date : 02/04/2025</p>
+                    <p>idea : Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At</p>
+                </div>
+                <article class="project">
+                    <div class="project-image">
+                        <div class="placeholder" role="img" aria-label="Foto del proyecto 2"></div>
+                        <img src="images/logo-simple.svg" alt="">
+                    </div>
+                    <h3 lang="en">second project</h3>
+                    <button class="button" type="button" lang="en" data-project-toggle aria-expanded="false" aria-controls="project-2-details">Read more<span class="visually-hidden">: second project</span></button>
+                </article>
+                <div class="project-details" id="project-2-details" hidden>
+                    <p>For : lorem ipsum dolor</p>
+                    <p>date : 02/04/2025</p>
+                    <p>idea : Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <h2 class="footer-heading">más sobre nosotros</h2>
+
+            <div class="footer">
+                <ul class="footer-left">
+                    <li>
+                        <img src="images/phone.svg" alt="Teléfono">
+                        <div class="tel-numbers">
+                            <a href="tel:0960589849">0960589849</a>
+                            <a href="tel:0995017994">0995017994</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="images/instagram.svg" alt="Instagram">
+                        <a href="https://instagram.com/armoarqec/">armoarqec</a>
+                    </li>
+                    <li>
+                        <img src="images/mail.svg" alt="Correo electrónico">
+                        <a href="mailto:armoarqec@gmail.com">armoarqec@gmail.com</a>
+                    </li>
+                </ul>
+
+                <div class="footer-right">
+                    <a class="button footer-link" style="--button-width: 547; --icon: 53" href="equipo.html">
+                        Conozca a nuestro equipo.
+                        <img src="images/person.svg" alt="">
+                    </a>
+                    <a class="button footer-link" style="--button-width: 480; --icon: 43" href="servicios.html">
+                        Descubra las ofertas.
+                        <img src="images/architect.svg" alt="">
+                    </a>
+                    <a class="button footer-link" style="--button-width: 397; --icon: 57" href="index.html#contacto">
+                        Contáctanos.
+                        <img src="images/contact.svg" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                <!-- TODO: add href once the privacy page exists -->
+                <a>Copyright y Política de privacidad</a>
+                <div class="footer-mark" aria-hidden="true">
+                    <img src="images/logo-simple.svg" alt="">
+                    <span>ARMO</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

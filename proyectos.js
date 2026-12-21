@@ -3,7 +3,7 @@ const toggles = document.querySelectorAll("[data-project-toggle]");
 
 function setOpen(toggle, open) {
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.firstChild.textContent = open ? "Read less" : "Read more";
+    toggle.firstChild.textContent = open ? "Leer menos" : "Leer más";
     document.getElementById(toggle.getAttribute("aria-controls")).hidden = !open;
 }
 

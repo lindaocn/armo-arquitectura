@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ARMO Arquitectura | Inicio</title>
+    <meta name="description" content="ARMO Arquitectura: visualización 3D, diseño, topografía y construcción en Ecuador.">
 <link href="header.css" rel="stylesheet">
 <link href="main.css" rel="stylesheet">
 <link href="footer.css" rel="stylesheet">
@@ -18,24 +19,22 @@
 
     <header class="header">
         <div class="header-logo-text">
-            <img class="logo-header" src="./images/logo.svg" alt="Logo">
-        <!-- <section class="pages"> -->
+            <img class="logo-header" src="./images/logo.svg" alt="ARMO Arquitectura">
+            <nav aria-label="Principal">
             <ul class="header-list">
                 <li>
-                    <a class="header-list-item" href="index.html">Inicio</a>
+                    <a class="header-list-item" href="index.html" aria-current="page">Inicio</a>
                 </li>
                 <li>
                     <a class="header-list-item" href="equipo.html">Equipo</a>
                 </li>
                 <li>
-                    <a class="header-list-item"href="servicios.html">Servicios</a>
+                    <a class="header-list-item" href="servicios.html">Servicios</a>
                 </li> 
             </ul>
+            </nav>
         </div>
-        <div>
-        <!-- </section> -->
-            <button class="contact-button">Contáctanos</button>
-        </div>
+        <a class="contact-button" href="contact.html">Contáctanos</a>
     </header>
 
     <main>
@@ -45,12 +44,12 @@
         </div>
 
 
-        <div class="home-project">
+        <div class="home-project" id="proyectos">
             <div class="home-project-text">
                 <p>Descubre nuestros últimos</p>
                 <h2>PROYECTOS</h2>
             </div>
-            <img class="logo-simple" src="./images/logo-simple.svg" alt="Logo simple">
+            <img class="logo-simple" src="./images/logo-simple.svg" alt="">
         </div>
 
         <section class="offer">
@@ -77,12 +76,12 @@
                     </div>
 
                     <div class="picture">
-                        <img class="offer-tb-img" src="./images/logo-servicios.svg" alt="Services image">
+                        <img class="offer-tb-img" src="./images/logo-servicios.svg" alt="">
                     </div>
 
                     <div class="offer-tb3">
                         <h3 class="offer-tb-h3">topografía</h3>
-                        <p class="offer-tb-txt3">planimtrias, <br>
+                        <p class="offer-tb-txt3">planimetrías, <br>
                             mapeo con <br>
                             dron/rtk</p>
                     </div>
@@ -109,29 +108,29 @@
         <div class="footer-left">
     
             <div class="telephone">
-                <img class="logo" src="./images/phone.svg" alt="Phone icon">
+                <img class="logo" src="./images/phone.svg" alt="">
 
                 <div class="body tel-numbers">
                     <div class="tel-numbers1">
-                        <a class="body-footer" href="tel:0960589849">0960589849</p>
+                        <a class="body-footer" href="tel:0960589849">0960589849</a>
                     </div>
 
                     <div class="tel-numbers2">
-                        <a class="body-footer" href="tel:0995017994">0995017994</p>
+                        <a class="body-footer" href="tel:0995017994">0995017994</a>
                     </div>
                 </div>
 
             </div>
 
             <div class="Instagram">
-                <img class="logo" src="./images/instagram.svg" alt="Phone icon">
+                <img class="logo" src="./images/instagram.svg" alt="">
 
                 <a class="body-footer" href="https://instagram.com/armoarqec/">armoarqec</a>
 
             </div>
 
             <div class="email">
-                <img class="logo" src="./images/mail.svg" alt="Phone icon">
+                <img class="logo" src="./images/mail.svg" alt="">
                 <a class="body-footer" href="mailto:armoarqec@gmail.com">armoarqec@gmail.com</a>
             </div>
 
@@ -140,17 +139,17 @@
         <div class="footer-right">
             <div class="footer-contact">
                 <a class="body-footer-r" href="contact.html">Contactez-nous.</a>
-                <img class="footer-right-logo" src="./images/person.svg" alt="Logo of the website">
+                <img class="footer-right-logo" src="./images/person.svg" alt="">
             </div>
 
             <div class="footer-team">
-                <a class="body-footer-r" href="notre-équipe.html">Connaître notre équipe.</a>
-                <img class="footer-right-logo" src="./images/architect.svg" alt="Logo of the website">
+                <a class="body-footer-r" href="equipo.html">Connaître notre équipe.</a>
+                <img class="footer-right-logo" src="./images/architect.svg" alt="">
             </div>
 
                 <div class="footer-projects">
-                <a class="body-footer-r" href="nos-projets.html">Trouvez nos projets.</a>
-                <img class="footer-right-logo" src="./images/contact.svg" alt="Logo of the website">
+                <a class="body-footer-r" href="index.html#proyectos">Trouvez nos projets.</a>
+                <img class="footer-right-logo" src="./images/contact.svg" alt="">
             </div>
         </div>
     </div>    

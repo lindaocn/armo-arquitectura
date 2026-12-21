@@ -63,3 +63,62 @@
     background-color: #10ADA3;
 }
 
+a.contact-button {
+    height: auto;
+    text-decoration: none;
+}
+
+.header a:focus-visible {
+    outline: 3px solid #10ADA3;
+    outline-offset: 4px;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+    .header-logo-text,
+    .header-list {
+        gap: 2rem;
+    }
+
+    .header-list {
+        padding: 0;
+    }
+
+    .logo-header {
+        width: 110px;
+    }
+}
+
+/* Mobile: logo and contact on top, navigation on its own row */
+@media (max-width: 700px) {
+    .header {
+        flex-wrap: wrap;
+        padding-top: 0.5rem;
+    }
+
+    .header-logo-text {
+        display: contents;
+    }
+
+    .header nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .header-list {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 1rem;
+        margin: 1rem 0 0;
+        a {
+            display: inline-block;
+            padding: 0.6rem 0;
+            font-size: 18px;
+        }
+    }
+
+    .contact-button {
+        padding: 0.75rem 1rem;
+        font-size: 18px;
+    }
+}

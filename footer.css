@@ -44,6 +44,7 @@ footer{
 
 .tel-numbers{
     display: flex;
+    gap: 25px;
     flex-direction: column;
     align-self: center;
 
@@ -132,4 +133,73 @@ footer{
 
 .body-footer:hover {
     color: #01306D;
+}
+
+/* Tablet and mobile */
+@media (max-width: 1100px) {
+    .footer {
+        gap: 3rem;
+    }
+
+    .footer-right {
+        flex: 1;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 700px) {
+    footer {
+        margin-top: 4rem;
+    }
+
+    .footer-heading {
+        padding: 0;
+    }
+
+    .footer,
+    .footer-right {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+    }
+
+    .footer {
+        gap: 2.5rem;
+    }
+
+    .footer-left {
+        gap: 1.5rem;
+    }
+
+    .footer-right {
+        gap: 1rem;
+    }
+
+    .telephone,
+    .Instagram,
+    .email {
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 1.5rem;
+        margin-left: 0;
+    }
+
+    .footer .logo {
+        width: 48px;
+        height: 48px;
+        padding-bottom: 0;
+    }
+
+    .tel-numbers {
+        gap: 0.75rem;
+    }
+
+    .footer-contact,
+    .footer-team,
+    .footer-projects {
+        gap: 1rem;
+        padding: 1rem 1.25rem;
+    }
 }

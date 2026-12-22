@@ -1,0 +1,337 @@
+.slogan {
+    width: calc(1151 * var(--u));
+    margin: calc(62 * var(--u)) auto 0;
+    text-align: center;
+}
+
+.home-project {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: calc(96 * var(--u));
+    padding: 0 calc(108 * var(--u));
+}
+
+.home-project-text {
+    flex: none;
+    margin-top: calc(69 * var(--u));
+}
+
+.home-project-text p {
+    font-size: var(--fs-lead);
+    white-space: nowrap;
+}
+
+.home-project a {
+    text-decoration: none;
+}
+
+.logo-simple {
+    flex: none;
+    width: calc(530 * var(--u));
+    height: auto;
+}
+
+/* Services */
+.title-services {
+    --bar-start: 33;
+    margin-top: calc(130 * var(--u));
+}
+
+.offer-tb {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(80 * var(--u));
+    margin-top: calc(102 * var(--u));
+}
+
+.offer-item {
+    display: flex;
+    flex-direction: column;
+    gap: calc(24 * var(--u));
+}
+
+.offer-item-wide {
+    width: calc(632 * var(--u));
+    text-align: center;
+}
+
+.offer-tb23 {
+    display: flex;
+    align-items: center;
+    gap: calc(120 * var(--u));
+}
+
+.offer-left {
+    width: calc(265 * var(--u));
+}
+
+.offer-right {
+    width: calc(306 * var(--u));
+    text-align: right;
+}
+
+.offer-right p {
+    width: calc(232 * var(--u));
+    margin-left: auto;
+}
+
+.offer-tb-img {
+    width: calc(222 * var(--u));
+    height: calc(222 * var(--u));
+}
+
+.offer-button {
+    --button-width: 516;
+    margin-top: calc(95 * var(--u));
+}
+
+/* Team */
+.title-team {
+    --bar-inset: 29;
+    --bar-start: 430;
+    --bar-start-mobile: 34%;
+    margin-top: calc(141 * var(--u));
+}
+
+.team {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: calc(66 * var(--u));
+    margin-top: calc(81 * var(--u));
+    padding-left: calc(167 * var(--u));
+}
+
+/* Angular lines behind the portraits */
+.team::before,
+.team::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: solid var(--turquoise);
+    border-width: calc(20 * var(--u)) 0 0 calc(20 * var(--u));
+    border-top-left-radius: calc(20 * var(--u));
+}
+
+.team::before {
+    top: calc(163 * var(--u));
+    left: calc(110 * var(--u));
+    width: calc(1061.5 * var(--u));
+    height: calc(174.5 * var(--u));
+}
+
+.team::after {
+    top: 0;
+    left: calc(619 * var(--u));
+    width: calc(495 * var(--u));
+    height: calc(409.5 * var(--u));
+    border-color: var(--navy);
+}
+
+.member {
+    width: calc(431 * var(--u));
+    text-align: center;
+}
+
+.member h3 {
+    white-space: nowrap;
+}
+
+.member .placeholder {
+    width: 100%;
+    height: calc(493 * var(--u));
+    border-radius: var(--radius);
+}
+
+.member-angie {
+    margin-top: calc(210 * var(--u));
+    h3 {
+        margin-bottom: calc(24 * var(--u));
+        color: var(--turquoise);
+    }
+    p {
+        margin-top: calc(37 * var(--u));
+    }
+    .button {
+        margin-top: calc(44 * var(--u));
+    }
+}
+
+.member-antoni {
+    margin-top: calc(53 * var(--u));
+    h3 {
+        margin-bottom: calc(33 * var(--u));
+    }
+    p {
+        width: calc(386 * var(--u));
+        margin: calc(35 * var(--u)) auto 0;
+    }
+}
+
+/* Contact form */
+.title-contact {
+    --bar-start: 537;
+    --bar-start-mobile: 24%;
+    margin-top: calc(176 * var(--u));
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, calc(430 * var(--u)));
+    justify-content: space-between;
+    width: calc(1055 * var(--u));
+    margin: calc(103 * var(--u)) auto 0;
+}
+
+.field {
+    width: 100%;
+    height: calc(82 * var(--u));
+    padding: 0 calc(49 * var(--u));
+    border: 5px solid var(--turquoise);
+    border-radius: var(--radius);
+    background-color: rgb(16 173 163 / 10%);
+    color: black;
+    font-family: var(--font-ui);
+    line-height: 1.2;
+    font-size: var(--fs-body);
+}
+
+.field::placeholder {
+    color: var(--turquoise);
+    opacity: 1;
+}
+
+.field-message {
+    grid-column: 1 / -1;
+    height: calc(319 * var(--u));
+    margin-top: calc(45 * var(--u));
+    padding-block: calc(43 * var(--u));
+    border-color: var(--navy);
+    background-color: rgb(1 48 109 / 10%);
+    resize: vertical;
+}
+
+.field-message::placeholder {
+    color: black;
+}
+
+.contact-form .button {
+    grid-column: 1 / -1;
+    margin-top: calc(87 * var(--u));
+}
+
+@media (max-width: 767px) {
+    .slogan {
+        width: auto;
+        padding: 0 var(--gutter);
+        font-size: clamp(20px, 6.6vw, 40px);
+    }
+
+    .home-project {
+        flex-direction: column-reverse;
+        gap: 24px;
+        padding: 0 var(--gutter);
+    }
+
+    .home-project-text {
+        margin-top: 0;
+    }
+
+    .logo-simple {
+        width: 100%;
+    }
+
+    .offer-tb {
+        gap: 32px;
+        padding: 0 var(--gutter);
+    }
+
+    .offer-tb23 {
+        flex-direction: column;
+        gap: 32px;
+        width: 100%;
+    }
+
+    .offer-tb-img {
+        order: -1;
+        width: 140px;
+        height: 140px;
+    }
+
+    .offer-item,
+    .offer-right p {
+        width: 100%;
+        text-align: center;
+    }
+
+    .offer-button,
+    .contact-form {
+        width: calc(100% - 2 * var(--gutter));
+    }
+
+    /* Each portrait keeps its own corner line */
+    .team {
+        flex-direction: column;
+        gap: 48px;
+        padding: 0 var(--gutter);
+    }
+
+    .team::before,
+    .team::after {
+        content: none;
+    }
+
+    .member {
+        width: 100%;
+        margin-top: 0;
+        padding: 20px 0 0 22px;
+        background:
+            linear-gradient(var(--line), var(--line)) 0 0 / 100% 10px no-repeat,
+            linear-gradient(var(--line), var(--line)) 0 0 / 10px 200px no-repeat;
+        h3 {
+            margin-bottom: 14px;
+            text-align: left;
+        }
+        p {
+            width: auto;
+            margin-top: 18px;
+        }
+    }
+
+    .member-angie {
+        --line: var(--turquoise);
+    }
+
+    .member-antoni {
+        --line: var(--navy);
+    }
+
+    .member .placeholder {
+        height: auto;
+        aspect-ratio: 431 / 493;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 36px;
+    }
+
+    .field {
+        height: 58px;
+        padding: 0 18px;
+        border-width: 3px;
+    }
+
+    .field-message {
+        height: 180px;
+        margin-top: 0;
+        padding-block: 16px;
+    }
+
+    .contact-form .button {
+        margin-top: 8px;
+    }
+}

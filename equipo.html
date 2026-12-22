@@ -1,17 +1,129 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-<link href="header.css" rel="stylesheet">
-<link href="main.css" rel="stylesheet">
-<link href="footer.css" rel="stylesheet">
-<!-- Fonts -->
-<link rel="stylesheet" href="https://use.typekit.net/buh8yrg.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
+    <title>Equipo | ARMO Arquitectura</title>
+    <meta name="description" content="Conozca al equipo de ARMO: arquitectura e ingeniería civil en Ecuador.">
 
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://use.typekit.net/buh8yrg.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&family=Rubik+Mono+One&display=swap">
+
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="equipo.css">
+    <link rel="stylesheet" href="footer.css">
 </head>
-<h1 class="in-construction">Still work in progress... Coming soon!</h1>
+<body>
+    <header class="header container">
+        <a href="index.html">
+            <img class="logo-header" src="images/logo-header.png" width="143" height="143" alt="ARMO Arquitectura, inicio">
+        </a>
+        <nav aria-label="Principal">
+            <ul class="header-list">
+                <li><a class="header-list-item" href="index.html">Inicio</a></li>
+                <li><a class="header-list-item" href="equipo.html" aria-current="page">Equipo</a></li>
+                <li><a class="header-list-item" href="servicios.html">Servicios</a></li>
+            </ul>
+        </nav>
+        <a class="button contact-button" href="index.html#contacto">Contáctenos</a>
+    </header>
+
+    <main>
+        <div class="placeholder team-banner"></div>
+
+        <h1 class="page-title"><span>Descubra nuestros</span> Equipo</h1>
+
+        <p class="team-intro">Somos dos jóvenes graduados en 2023. Creamos juntos ARMO para ofrecer las mejores soluciones a sus ideas de arquitectura.</p>
+
+        <div class="profiles">
+            <article class="profile profile-angie">
+                <h2>Angie Reinoso</h2>
+                <div class="profile-media">
+                    <div class="placeholder" role="img" aria-label="Foto de Angie Reinoso"></div>
+                    <!-- TODO: add LinkedIn URL -->
+                    <a class="button">LinkedIn</a>
+                </div>
+                <p class="profile-text">Arquitecta por la Universidad de Cuenca, con experiencia en diseño arquitectónico, especializada en la creación de renders de alta calidad y visualizaciones arquitectónicas. Domina herramientas como ArchiCAD, AutoCAD, SketchUp, Lumion, Adobe Photoshop e Illustrator, aplicando creatividad y precisión técnica para proyectos innovadores. Experiencia en trabajo de campo con comunidades diversas, enfocándose en la aplicación de normativas legales y sostenibilidad.</p>
+            </article>
+
+            <article class="profile profile-anthony">
+                <h2>Anthony</h2>
+                <p class="profile-text">Ingeniero Civil por la Universidad Técnica de Ambato, especializado en levantamientos planimétricos con tecnología RTK, dron. Domina herramientas como Civil 3D, AutoCAD 3D, Sap2000 y Project, aplicando conocimientos de cálculo estructural y seguimiento de obra. Experiencia en trabajo de campo en comunidades rurales y zonas petroleras.</p>
+                <div class="profile-media">
+                    <div class="placeholder" role="img" aria-label="Foto de Anthony"></div>
+                    <!-- TODO: add LinkedIn URL -->
+                    <a class="button">LinkedIn</a>
+                </div>
+            </article>
+        </div>
+
+        <div class="team-closing">
+            <p>Nos enfocamos en cada detalle y escuchamos a nuestros clientes. Su opinión guía nuestro proceso.</p>
+            <p>Como ingeniero y arquitecto en Ecuador, convertimos sus ideas en soluciones innovadoras con compromiso y calidad.</p>
+        </div>
+
+        <ul class="service-icons">
+            <li class="service-icon" style="--icon: 71%"><img src="images/badge-3d.svg" alt="Visualización 3D"></li>
+            <li class="service-icon" style="--icon: 73.5%"><img src="images/design-ideas.svg" alt="Diseño"></li>
+            <li class="service-icon" style="--icon: 86%"><img src="images/map.svg" alt="Topografía"></li>
+            <li class="service-icon" style="--icon: 66.5%"><img src="images/model.svg" alt="Construcción"></li>
+        </ul>
+
+        <a class="button offers-button" href="servicios.html">Descubra nuestras ofertas.</a>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <h2 class="footer-heading">más sobre nosotros</h2>
+
+            <div class="footer">
+                <ul class="footer-left">
+                    <li>
+                        <img src="images/phone.svg" alt="Teléfono">
+                        <div class="tel-numbers">
+                            <a href="tel:0960589849">0960589849</a>
+                            <a href="tel:0995017994">0995017994</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="images/instagram.svg" alt="Instagram">
+                        <a href="https://instagram.com/armoarqec/">armoarqec</a>
+                    </li>
+                    <li>
+                        <img src="images/mail.svg" alt="Correo electrónico">
+                        <a href="mailto:armoarqec@gmail.com">armoarqec@gmail.com</a>
+                    </li>
+                </ul>
+
+                <div class="footer-right">
+                    <a class="button footer-link" style="--button-width: 547; --icon: 53" href="equipo.html">
+                        Conozca a nuestro equipo.
+                        <img src="images/person.svg" alt="">
+                    </a>
+                    <a class="button footer-link" style="--button-width: 480; --icon: 43" href="servicios.html">
+                        Descubra las ofertas.
+                        <img src="images/architect.svg" alt="">
+                    </a>
+                    <a class="button footer-link" style="--button-width: 397; --icon: 57" href="index.html#contacto">
+                        Contáctenos.
+                        <img src="images/contact.svg" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                <!-- TODO: add href once the privacy page exists -->
+                <a>Copyright y Política de privacidad</a>
+                <div class="footer-mark" aria-hidden="true">
+                    <img src="images/logo-simple.svg" alt="">
+                    <span>ARMO</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

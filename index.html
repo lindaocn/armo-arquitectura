@@ -1,160 +1,167 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-<link href="header.css" rel="stylesheet">
-<link href="main.css" rel="stylesheet">
-<link href="footer.css" rel="stylesheet">
-<!-- Fonts -->
-<link rel="stylesheet" href="https://use.typekit.net/buh8yrg.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
+    <title>Inicio | ARMO Arquitectura</title>
+    <meta name="description" content="ARMO Arquitectura: visualización 3D, diseño, topografía y construcción en Ecuador.">
 
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://use.typekit.net/buh8yrg.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&family=Rubik+Mono+One&display=swap">
+
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="inicio.css">
+    <link rel="stylesheet" href="footer.css">
 </head>
 <body>
-
-    <header class="header">
-        <div class="header-logo-text">
-            <img class="logo-header" src="./images/logo.svg" alt="Logo">
-        <!-- <section class="pages"> -->
+    <header class="header container">
+        <a href="index.html">
+            <img class="logo-header" src="images/logo-header.png" width="143" height="143" alt="ARMO Arquitectura, inicio">
+        </a>
+        <nav aria-label="Principal">
             <ul class="header-list">
-                <li>
-                    <a class="header-list-item" href="index.html">Inicio</a>
-                </li>
-                <li>
-                    <a class="header-list-item" href="equipo.html">Equipo</a>
-                </li>
-                <li>
-                    <a class="header-list-item"href="servicios.html">Servicios</a>
-                </li> 
+                <li><a class="header-list-item" href="index.html" aria-current="page">Inicio</a></li>
+                <li><a class="header-list-item" href="equipo.html">Equipo</a></li>
+                <li><a class="header-list-item" href="servicios.html">Servicios</a></li>
             </ul>
-        </div>
-        <div>
-        <!-- </section> -->
-            <button class="contact-button">Contáctanos</button>
-        </div>
+        </nav>
+        <a class="button contact-button" href="index.html#contacto">Contáctenos</a>
     </header>
 
     <main>
-        <div class="home-slogan">
-            <h1 class="slogan rubik-mono">Innovación en cada línea, <br>
-                tecnología en cada detalle</h1>
-        </div>
+        <h1 class="slogan">Innovación en cada línea, tecnología en cada detalle</h1>
 
-
-        <div class="home-project">
+        <section class="home-project container">
             <div class="home-project-text">
-                <p>Descubre nuestros últimos</p>
-                <h2>PROYECTOS</h2>
+                <p>Descubra nuestros últimos</p>
+                <h2><a href="servicios.html#proyectos">Proyectos</a></h2>
             </div>
-            <img class="logo-simple" src="./images/logo-simple.svg" alt="Logo simple">
-        </div>
+            <img class="logo-simple" src="images/logo-simple.svg" width="530" height="276" alt="">
+        </section>
 
-        <section class="offer">
-            <div class="offer-intro">
-            
-            <h2 class="offer-heading">Servicios</h2>
+        <section aria-labelledby="servicios-title">
+            <h2 class="section-title title-services" id="servicios-title">servicios</h2>
 
-            </div>
-
-        
-            <div class="offer-tb">
-                <div class="offer-tb1">
-                    <h3 class="offer-tb-h1">VISUALIZACIÓN 3D</h3>
-                    <p class="offer-tb-txt1">Renderizado, imágenes e impresión, 3D, <br>
-                        recorridos en realidad virtual</p>
+            <div class="offer-tb container">
+                <div class="offer-item offer-item-wide">
+                    <h3>Visualización 3D</h3>
+                    <p>Renderizado, imágenes e impresión, 3D, recorridos en realidad virtual</p>
                 </div>
-                
+
                 <div class="offer-tb23">
-                    <div class="offer-tb2">
-                        <h3 class="offer-tb-h2">DISEÑO</h3>
-                        <p class="offer-tb-txt2">planos <br>
-                            arquitectónicos y <br>
-                            estructurales</p>
+                    <div class="offer-item offer-left">
+                        <h3>Diseño</h3>
+                        <p>planos arquitectónicos y estructurales</p>
                     </div>
-
-                    <div class="picture">
-                        <img class="offer-tb-img" src="./images/logo-servicios.svg" alt="Services image">
-                    </div>
-
-                    <div class="offer-tb3">
-                        <h3 class="offer-tb-h3">topografía</h3>
-                        <p class="offer-tb-txt3">planimtrias, <br>
-                            mapeo con <br>
-                            dron/rtk</p>
+                    <img class="offer-tb-img" src="images/logo-servicios.svg" width="222" height="222" alt="">
+                    <div class="offer-item offer-right">
+                        <h3>topografía</h3>
+                        <p>planimetrías, mapeo con dron/rtk</p>
                     </div>
                 </div>
 
-                <div class="offer-tb4">
-                    <h3 class="offer-tb-h4">CONSTRUCCIÓN</h3>
-                    <p class="offer-tb-txt4">Servicios de remodelación para zonas <br>
-                        residenciales, comerciales y laborales</p>
+                <div class="offer-item offer-item-wide">
+                    <h3>Construcción</h3>
+                    <p>Servicios de remodelación para zonas residenciales, comerciales y laborales</p>
                 </div>
-
             </div>
 
+            <a class="button offer-button" href="servicios.html">Descubra nuestros servicios</a>
+        </section>
+
+        <section aria-labelledby="equipo-title">
+            <h2 class="section-title title-team" id="equipo-title">equipo</h2>
+
+            <div class="team container">
+                <article class="member member-angie">
+                    <h3>Angie Reinoso</h3>
+                    <div class="placeholder" role="img" aria-label="Foto de Angie Reinoso"></div>
+                    <p>Arquitecta por la Universidad de Cuenca 2023</p>
+                    <!-- TODO: add LinkedIn URL -->
+                    <a class="button">LinkedIn</a>
+                </article>
+
+                <article class="member member-antoni">
+                    <h3>Antoni Morejón</h3>
+                    <div class="placeholder" role="img" aria-label="Foto de Antoni Morejón"></div>
+                    <p>Ingeniero Civil por la Universidad Técnica de Ambato 2023</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" aria-labelledby="contacto-title">
+            <h2 class="section-title title-contact" id="contacto-title">contáctenos</h2>
+
+            <!-- Submissions are collected by Netlify Forms -->
+            <form class="contact-form" name="contacto" method="post" data-netlify="true">
+                <input type="hidden" name="form-name" value="contacto">
+                <div>
+                    <label class="visually-hidden" for="email">Correo electrónico</label>
+                    <input class="field" id="email" name="email" type="email" autocomplete="email" placeholder="Correo electrónico" required>
+                </div>
+                <div>
+                    <label class="visually-hidden" for="name">Nombre</label>
+                    <input class="field" id="name" name="name" type="text" autocomplete="name" placeholder="Nombre" required>
+                </div>
+                <label class="visually-hidden" for="message">Mensaje</label>
+                <textarea class="field field-message" id="message" name="message" placeholder="Mensaje" required></textarea>
+                <button class="button" type="submit">Enviar mensaje</button>
+            </form>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-heading">
-                <h2>más sobre nosotros</h2>
-        </div>
-    
-    <div class="footer">
+    <footer class="site-footer">
+        <div class="container">
+            <h2 class="footer-heading">más sobre nosotros</h2>
 
-        <div class="footer-left">
-    
-            <div class="telephone">
-                <img class="logo" src="./images/phone.svg" alt="Phone icon">
+            <div class="footer">
+                <ul class="footer-left">
+                    <li>
+                        <img src="images/phone.svg" alt="Teléfono">
+                        <div class="tel-numbers">
+                            <a href="tel:0960589849">0960589849</a>
+                            <a href="tel:0995017994">0995017994</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="images/instagram.svg" alt="Instagram">
+                        <a href="https://instagram.com/armoarqec/">armoarqec</a>
+                    </li>
+                    <li>
+                        <img src="images/mail.svg" alt="Correo electrónico">
+                        <a href="mailto:armoarqec@gmail.com">armoarqec@gmail.com</a>
+                    </li>
+                </ul>
 
-                <div class="body tel-numbers">
-                    <div class="tel-numbers1">
-                        <a class="body-footer" href="tel:0960589849">0960589849</p>
-                    </div>
-
-                    <div class="tel-numbers2">
-                        <a class="body-footer" href="tel:0995017994">0995017994</p>
-                    </div>
+                <div class="footer-right">
+                    <a class="button footer-link" style="--button-width: 547; --icon: 53" href="equipo.html">
+                        Conozca a nuestro equipo.
+                        <img src="images/person.svg" alt="">
+                    </a>
+                    <a class="button footer-link" style="--button-width: 480; --icon: 43" href="servicios.html">
+                        Descubra las ofertas.
+                        <img src="images/architect.svg" alt="">
+                    </a>
+                    <a class="button footer-link" style="--button-width: 397; --icon: 57" href="index.html#contacto">
+                        Contáctenos.
+                        <img src="images/contact.svg" alt="">
+                    </a>
                 </div>
-
             </div>
 
-            <div class="Instagram">
-                <img class="logo" src="./images/instagram.svg" alt="Phone icon">
-
-                <a class="body-footer" href="https://instagram.com/armoarqec/">armoarqec</a>
-
-            </div>
-
-            <div class="email">
-                <img class="logo" src="./images/mail.svg" alt="Phone icon">
-                <a class="body-footer" href="mailto:armoarqec@gmail.com">armoarqec@gmail.com</a>
-            </div>
-
-        </div>
-
-        <div class="footer-right">
-            <div class="footer-contact">
-                <a class="body-footer-r" href="contact.html">Contactez-nous.</a>
-                <img class="footer-right-logo" src="./images/person.svg" alt="Logo of the website">
-            </div>
-
-            <div class="footer-team">
-                <a class="body-footer-r" href="notre-équipe.html">Connaître notre équipe.</a>
-                <img class="footer-right-logo" src="./images/architect.svg" alt="Logo of the website">
-            </div>
-
-                <div class="footer-projects">
-                <a class="body-footer-r" href="nos-projets.html">Trouvez nos projets.</a>
-                <img class="footer-right-logo" src="./images/contact.svg" alt="Logo of the website">
+            <div class="footer-legal">
+                <!-- TODO: add href once the privacy page exists -->
+                <a>Copyright y Política de privacidad</a>
+                <div class="footer-mark" aria-hidden="true">
+                    <img src="images/logo-simple.svg" alt="">
+                    <span>ARMO</span>
+                </div>
             </div>
         </div>
-    </div>    
     </footer>
-
 </body>
 </html>

@@ -1,0 +1,216 @@
+/* Privacy and copyright page, thank-you page and 404 page */
+.legal-title {
+    margin-top: calc(62 * var(--u));
+    color: var(--turquoise);
+    font-size: var(--fs-h2);
+    text-align: center;
+}
+
+.legal-title span {
+    display: block;
+    color: black;
+    font-family: var(--font-body);
+    font-size: var(--fs-lead);
+    line-height: 1.5;
+    text-transform: none;
+}
+
+.legal-date {
+    margin-top: calc(24 * var(--u));
+    font-size: var(--fs-small);
+    text-align: center;
+}
+
+.legal-nav {
+    display: flex;
+    justify-content: center;
+    gap: calc(43 * var(--u));
+    margin-top: calc(56 * var(--u));
+}
+
+.legal-nav .button {
+    --button-width: 368;
+    margin: 0;
+}
+
+.title-privacy {
+    --bar-start: 33;
+    margin-top: calc(110 * var(--u));
+}
+
+.title-copyright {
+    --bar-start: 430;
+    --bar-start-mobile: 24%;
+    margin-top: calc(130 * var(--u));
+}
+
+.legal-text {
+    width: calc(1047 * var(--u));
+    margin: calc(70 * var(--u)) auto 0;
+    font-size: var(--fs-small);
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+.legal-text h3 {
+    margin: calc(64 * var(--u)) 0 calc(20 * var(--u));
+    font-size: clamp(18px, 2.1875vw, 28px);
+}
+
+.legal-text p + p,
+.legal-text p + ul,
+.legal-text ul + p {
+    margin-top: 0.8em;
+}
+
+.legal-text ul {
+    margin-bottom: 0;
+    padding-left: 1.3em;
+}
+
+.legal-text li::marker {
+    color: var(--turquoise);
+}
+
+.legal-text a:hover {
+    color: var(--navy);
+}
+
+.legal-lead {
+    color: var(--navy);
+    font-size: var(--fs-body);
+}
+
+/* Angular line, as on the team page */
+.legal-frame {
+    position: relative;
+    margin-top: calc(64 * var(--u));
+    padding: calc(56 * var(--u)) 0 calc(20 * var(--u)) calc(67 * var(--u));
+    border-left: calc(20 * var(--u)) solid var(--turquoise);
+}
+
+.legal-frame::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 68%;
+    height: calc(20 * var(--u));
+    background-color: var(--turquoise);
+}
+
+.legal-frame h3 {
+    margin-top: 0;
+}
+
+.legal-data {
+    margin: 0;
+}
+
+.legal-data div {
+    display: grid;
+    grid-template-columns: calc(260 * var(--u)) 1fr;
+    padding: 6px 0;
+}
+
+.legal-data dt {
+    color: var(--navy);
+}
+
+.legal-data dd {
+    margin: 0;
+}
+
+/* Details ARMO still has to provide */
+.todo {
+    padding: 0 6px;
+    background-color: #FFE58A;
+}
+
+.legal-text .legal-cards {
+    display: grid;
+    gap: calc(36 * var(--u));
+    margin-top: calc(36 * var(--u));
+    padding: 0;
+    list-style: none;
+}
+
+.legal-cards li {
+    padding: calc(34 * var(--u)) calc(46 * var(--u));
+    border: 5px solid var(--turquoise);
+    border-radius: var(--radius);
+}
+
+.legal-cards li:nth-child(even) {
+    border-color: var(--navy);
+}
+
+.legal-cards h4 {
+    margin: 0 0 calc(14 * var(--u));
+    color: var(--navy);
+    font-size: var(--fs-body);
+    font-weight: 400;
+}
+
+/* Thank-you and 404 pages */
+.notice {
+    padding: calc(60 * var(--u)) var(--gutter, 0) 0;
+    text-align: center;
+}
+
+.notice img {
+    width: calc(530 * var(--u));
+    height: auto;
+    margin: 0 auto;
+}
+
+.notice p {
+    margin: calc(40 * var(--u)) 0 calc(70 * var(--u));
+}
+
+@media (max-width: 767px) {
+    .legal-title,
+    .legal-nav,
+    .legal-date {
+        padding-inline: var(--gutter);
+    }
+
+    .legal-title {
+        font-size: clamp(19px, 6vw, 24px);
+    }
+
+    .legal-nav {
+        gap: 12px;
+    }
+
+    .legal-text {
+        width: auto;
+        margin-inline: var(--gutter);
+    }
+
+    .legal-frame {
+        padding-left: 20px;
+        border-left-width: 10px;
+    }
+
+    .legal-frame::before {
+        height: 10px;
+    }
+
+    .legal-data div {
+        grid-template-columns: 1fr;
+    }
+
+    .legal-cards li {
+        padding: 18px;
+        border-width: 3px;
+    }
+
+    .notice .legal-title {
+        padding: 0;
+    }
+
+    .notice img {
+        width: 240px;
+    }
+}

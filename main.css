@@ -1,3 +1,25 @@
+/* Fonts are self-hosted so visitors do not send their IP address to third parties */
+@font-face {
+    font-family: "Poppins";
+    src: url("fonts/poppins.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("fonts/inter.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Rubik Mono One";
+    src: url("fonts/rubik-mono-one.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
 /* Design tokens, base styles and shared components.
    --u is one Figma pixel: the maquette is 1280px wide, so the layout scales
    down proportionally until the mobile breakpoint (767px) takes over. */
@@ -11,7 +33,7 @@
     --page: 1280px;
 
     --font-title: "Rubik Mono One", monospace;
-    --font-body: "poppins", "Poppins", sans-serif;
+    --font-body: "Poppins", sans-serif;
     --font-ui: "Inter", arial, sans-serif;
 
     --fs-h1: clamp(22px, 3.90625vw, 50px);
@@ -20,6 +42,7 @@
     --fs-h3: clamp(20px, 2.8125vw, 36px);
     --fs-lead: clamp(22px, 3.125vw, 40px);
     --fs-body: clamp(17px, 2.34375vw, 30px);
+    --fs-small: clamp(16px, 1.71875vw, 22px);
 }
 
 *,
@@ -123,8 +146,11 @@ a {
     transition: background-color 0.3s ease;
 }
 
-.button:hover {
-    background-color: var(--turquoise);
+/* Only for real pointers: on touch screens the hover color would stick */
+@media (hover: hover) {
+    .button:hover {
+        background-color: var(--turquoise);
+    }
 }
 
 /* Section title between two bars. --bar-start is where the title's

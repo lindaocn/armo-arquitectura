@@ -5,12 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio | ARMO Arquitectura</title>
     <meta name="description" content="ARMO Arquitectura: visualización 3D, diseño, topografía y construcción en Ecuador.">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://use.typekit.net/buh8yrg.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&family=Rubik+Mono+One&display=swap">
+    <link rel="icon" type="image/png" href="images/logo-header.png">
+    <link rel="apple-touch-icon" href="images/logo-header.png">
 
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="header.css">
@@ -97,8 +93,10 @@
             <h2 class="section-title title-contact" id="contacto-title">contáctenos</h2>
 
             <!-- Submissions are collected by Netlify Forms -->
-            <form class="contact-form" name="contacto" method="post" data-netlify="true">
+            <form class="contact-form" name="contacto" method="post" action="/gracias.html" data-netlify="true" netlify-honeypot="web">
                 <input type="hidden" name="form-name" value="contacto">
+                <!-- Honeypot: people never see this field, bots fill it in -->
+                <label hidden>No rellene este campo <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
                 <div>
                     <label class="visually-hidden" for="email">Correo electrónico</label>
                     <input class="field" id="email" name="email" type="email" autocomplete="email" placeholder="Correo electrónico" required>
@@ -109,6 +107,10 @@
                 </div>
                 <label class="visually-hidden" for="message">Mensaje</label>
                 <textarea class="field field-message" id="message" name="message" placeholder="Mensaje" required></textarea>
+                <label class="consent">
+                    <input type="checkbox" name="consentimiento" value="acepto" required>
+                    <span>He leído la <a href="politica.html#privacidad">Política de privacidad</a> y acepto que ARMO trate mis datos para responder a este mensaje, incluida su transferencia a proveedores en el exterior.</span>
+                </label>
                 <button class="button" type="submit">Enviar mensaje</button>
             </form>
         </section>
@@ -154,8 +156,7 @@
             </div>
 
             <div class="footer-legal">
-                <!-- TODO: add href once the privacy page exists -->
-                <a>Copyright y Política de privacidad</a>
+                <a href="politica.html">Copyright y Política de privacidad</a>
                 <div class="footer-mark" aria-hidden="true">
                     <img src="images/logo-simple.svg" alt="">
                     <span>ARMO</span>
